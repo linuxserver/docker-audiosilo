@@ -81,7 +81,7 @@ github.com/dustin/go-humanize         v1.1.0                                    
 github.com/go-jose/go-jose/v4         v4.1.9                                       go-module                   
 github.com/google/uuid                v1.6.0                                       go-module                   
 github.com/kodestar/audiosilo-meta    v0.27.1-0.20261124184937-df3a5311999e        go-module                   
-github.com/kodestar/audiosilo-server  v1.17.5-0.20261210100300-f0024a4012bc+dirty  go-module                   
+github.com/kodestar/audiosilo-server  v1.17.5-0.20261210123341-5a4acc698219+dirty  go-module                   
 github.com/mattn/go-sqlite3           v1.14.53                                     go-module                   
 github.com/remyoudompheng/bigfft      v0.0.0-20230129092748-24d4a6f8daec           go-module                   
 github.com/skip2/go-qrcode            v0.0.0-20200617195104-da1b6568686e           go-module                   
